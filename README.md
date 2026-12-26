@@ -42,7 +42,10 @@
 - Step 4: Enter the text you want
 - Step 5: Set the fint size
 - Step 6: Adjust the line spacing according to the line spacing in the paper
-- Step 7: Download the image. Enjoy!
+- Step 7: Run the blending cell with `overlay.jpeg` in the notebook folder.
+  Enter a Gaussian blur radius in pixels, such as `1.5`, to soften the final
+  image. Press Enter or use `0` to keep it sharp. The maximum radius is the
+  longer side of the image in pixels. Download `output_image_final.jpg`.
 - Step 8: Star this repository and follow me on github😇
 
 ---
